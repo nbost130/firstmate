@@ -1,0 +1,1 @@
+ok - landed teardown without lsof leaves a prefix-named worker running

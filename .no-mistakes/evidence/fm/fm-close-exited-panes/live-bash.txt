@@ -1,0 +1,19 @@
+
+=== last rows of the pane (env PS1='$ ' bash --norc --noprofile, unsubmitted)
+defghi abcdefghi abcdefghi abcdefghi abc
+defghi abcdefghi abcdefghi abcdefghi abc
+defghi xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+$
+
+=== --close-pane
+REFUSED: task task-x1 still has pending composer text; keeping the pane.
+rc=1
+CHECK ok: pane with the unsubmitted command kept
+
+=== same pane, command cleared, idle prompt
+$
+close-pane task-x1 complete (window narrow:fm-task-x1 closed, copy retained at /var/folders/0x/82frv8454k16w5gy3ffmthmm0000gn/T//fm-teardown-close-pane.X7ubvQ/long-38539/wt)
+rc=0
+CHECK ok: idle pane closed
+
+RESULT: pass

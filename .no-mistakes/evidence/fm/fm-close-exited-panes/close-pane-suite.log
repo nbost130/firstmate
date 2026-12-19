@@ -1,0 +1,21 @@
+ok - exited worker with PR still open: pane closed, copy retained
+ok - unsubmitted typed text in the shell: pane kept
+ok - wrapped unsubmitted text ending in a shell glyph: pane kept
+ok - unsubmitted text wrapped past the capture bound: pane kept
+ok - idle prompt wider than the pane: pane closed, copy retained
+ok - zsh continuation prompt: pane kept
+ok - herdr backend, composer state unprovable: pane kept
+ok - live agent: pane kept
+ok - unfinished exit: pane kept for recovery
+ok - teardown after merge still returns the copy
+ok - closed pane beside open windows: crew state stays done, endpoint reads closed
+ok - unfinished last status line: pane kept despite a PR or scout report
+ok - watcher closes an exited PR worker with a done or absent status
+ok - unread steer at close time: pane kept until it is handled
+ok - steer after close: surfaced once, other window untouched, empty inbox silent
+ok - send to a closed pane: message recorded, typed and --key refused, neighbour untouched
+ok - herdr leftover empty composer: closes when last, kept above a typed shell row
+ok - closed pane beside a prefix-named window: peek refuses, housekeeping stays quiet
+ok - landed teardown without lsof leaves a prefix-named worker running
+ok - watcher inventory skips pane_closed endpoints
+bash tests/fm-teardown-close-pane.test.sh  14.90s user 17.24s system 53% cpu 1:00.11 total

@@ -1,0 +1,7 @@
+$ bin/fm-herdr-lab.sh prepare fm-lab-closepane-37962-7119
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+rc=1
+$ herdr session list (names and running flags)
+{"name":"default","default":true,"running":false}
+{"name":"firstmate","default":false,"running":false}
+{"name":"fm-remote","default":false,"running":true}

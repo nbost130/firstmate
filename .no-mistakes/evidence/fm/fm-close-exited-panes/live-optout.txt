@@ -1,0 +1,8 @@
+
+=== exited, PR open, no opt-in: real watcher, 8s
+stale: closepane:fm-task-x1
+rc=0
+windows: seed fm-task-x1
+CHECK ok: pane kept without the opt-in
+
+RESULT: pass
